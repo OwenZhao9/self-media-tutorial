@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>自媒体起步行动手册 · 知识类账号副业版</title>
+<style>
+  :root {
+    --ink: #1f2430;
+    --ink-soft: #55607a;
+    --accent: #c2410c;
+    --accent-soft: #fff1e8;
+    --accent-border: #f5c9ad;
+    --ok: #0f766e;
+    --ok-soft: #ecfdf5;
+    --warn: #b45309;
+    --warn-soft: #fffbeb;
+    --line: #e6e3dd;
+    --bg: #faf8f4;
+    --card: #ffffff;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.75;
+    font-size: 16px;
+    padding: 40px 20px 80px;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; }
+  header.hero { margin-bottom: 36px; }
+  .kicker {
+    display: inline-block; font-size: 13px; letter-spacing: 2px; color: var(--accent);
+    border: 1px solid var(--accent-border); background: var(--accent-soft);
+    padding: 3px 12px; border-radius: 999px; margin-bottom: 14px; font-weight: 600;
+  }
+  h1 { font-size: 30px; line-height: 1.35; margin-bottom: 10px; letter-spacing: 0.5px; }
+  .sub { color: var(--ink-soft); font-size: 15px; }
+  .meta-line { margin-top: 14px; font-size: 13px; color: var(--ink-soft); }
+  .meta-line span { margin-right: 16px; }
+
+  section { margin-top: 44px; }
+  .sec-head { display: flex; align-items: baseline; gap: 12px; margin-bottom: 16px; border-bottom: 2px solid var(--ink); padding-bottom: 8px; }
+  .sec-num { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: 1px; white-space: nowrap; }
+  h2 { font-size: 21px; letter-spacing: 0.5px; }
+  h3 { font-size: 16.5px; margin: 22px 0 8px; }
+  p { margin-bottom: 12px; }
+  p.tight { margin-bottom: 6px; }
+  strong { font-weight: 650; }
+  em { font-style: normal; color: var(--accent); font-weight: 600; }
+
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 20px 22px; margin: 14px 0;
+  }
+  .callout {
+    border-left: 4px solid var(--accent); background: var(--accent-soft);
+    border-radius: 0 10px 10px 0; padding: 14px 18px; margin: 16px 0; font-size: 15px;
+  }
+  .callout.good { border-left-color: var(--ok); background: var(--ok-soft); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+  .callout .tag { font-weight: 700; font-size: 13px; letter-spacing: 1px; display: block; margin-bottom: 4px; }
+  .callout .tag.a { color: var(--accent); } .callout .tag.g { color: var(--ok); } .callout .tag.w { color: var(--warn); }
+
+  ul.clean, ol.clean { padding-left: 22px; margin: 8px 0 14px; }
+  ul.clean li, ol.clean li { margin-bottom: 8px; }
+
+  ul.checks { list-style: none; margin: 10px 0 14px; }
+  ul.checks li { position: relative; padding-left: 30px; margin-bottom: 10px; }
+  ul.checks li::before {
+    content: ""; position: absolute; left: 0; top: 5px; width: 16px; height: 16px;
+    border: 2px solid var(--accent); border-radius: 4px; background: #fff;
+  }
+  ul.xmarks { list-style: none; margin: 10px 0 14px; }
+  ul.xmarks li { position: relative; padding-left: 30px; margin-bottom: 10px; }
+  ul.xmarks li::before { content: "✕"; position: absolute; left: 2px; top: 0; color: #b91c1c; font-weight: 700; }
+  ul.ticks { list-style: none; margin: 10px 0 14px; }
+  ul.ticks li { position: relative; padding-left: 30px; margin-bottom: 10px; }
+  ul.ticks li::before { content: "✓"; position: absolute; left: 2px; top: 0; color: var(--ok); font-weight: 700; }
+
+  table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; background: var(--card); border-radius: 10px; overflow: hidden; }
+  th { background: var(--ink); color: #fff; text-align: left; padding: 10px 12px; font-weight: 600; font-size: 13.5px; letter-spacing: 0.5px; }
+  td { border-bottom: 1px solid var(--line); padding: 10px 12px; vertical-align: top; }
+  tr:last-child td { border-bottom: none; }
+  td.dim { color: var(--ink-soft); }
+  .fill { color: #a8a29e; }
+
+  .flow { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0; }
+  .flow .step {
+    background: var(--card); border: 1.5px solid var(--ink); border-radius: 8px;
+    padding: 6px 14px; font-weight: 600; font-size: 14px;
+  }
+  .flow .arr { color: var(--accent); font-weight: 700; }
+
+  .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 4px; }
+  .pill { font-size: 13px; background: var(--accent-soft); border: 1px solid var(--accent-border); color: var(--accent); padding: 3px 12px; border-radius: 999px; font-weight: 600; }
+
+  .divider-note { text-align: center; color: var(--ink-soft); font-size: 13px; margin: 40px 0 0; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-soft); }
+  footer a { color: var(--accent); text-decoration: none; }
+  footer li { margin-bottom: 4px; }
+  @media print { body { padding: 0; } .card, .callout { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="hero">
+  <span class="kicker">知识类账号 · 副业变现版</span>
+  <h1>自媒体起步行动手册</h1>
+  <p class="sub">写给"学不完、找不到对标、更了一阵没起色"的你。这份手册不求全,只回答三个问题:<strong>先学什么、对标怎么找、接下来30天做什么。</strong></p>
+  <p class="meta-line"><span>2026年7月</span><span>阅读约12分钟</span><span>执行周期30天</span></p>
+</header>
+
+<div class="callout">
+  <span class="tag a">先说结论</span>
+  ① 别五个平台一起做——<strong>主攻小红书</strong>,内容跑通后再分发其他平台。② 别"先学完再开始"——用下面的最小闭环,<strong>这周用什么才学什么</strong>。③ 找不到对标不是搜索问题,是<strong>定位太宽</strong>——"知识分享"搜不到对标,"帮职场人5分钟学会一个AI技巧"就能搜到一堆。④ 前期唯一目标:用15~20篇垂直笔记把账号标签打实,跑出1~2个可复制的内容模型。
+</div>
+
+<!-- ===================== 01 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">01</span><h2>先诊断:为什么更了一阵子没起色</h2></div>
+  <p>"没起色"极少是因为学得不够多,而几乎都是踩了下面这几个坑。对号入座,勾中越多,越说明问题不在努力程度:</p>
+  <ul class="checks">
+    <li><strong>内容杂——</strong>今天发读书、明天发生活、后天发干货。算法靠你前7~15篇内容给账号"贴标签",内容杂=标签模糊=推荐不精准=没流量。</li>
+    <li><strong>平台散——</strong>几个平台同时更,每个都浅尝辄止。每个平台的算法、形式、用户预期都不同,副业时间根本不够摊。</li>
+    <li><strong>凭感觉发——</strong>不看数据复盘,不知道哪篇为什么好、哪篇为什么差,等于每篇都在从零开始碰运气。</li>
+    <li><strong>追求完美——</strong>一篇磨三天,更新频率掉下来。起号期账号权重看的是更新稳定性和近期笔记表现,<em>完成比完美重要</em>。</li>
+    <li><strong>自己瞎琢磨——</strong>没有对标账号,选题、标题、封面全靠自己想。别人已经验证过的路,你在重新发明轮子。</li>
+  </ul>
+  <div class="callout good">
+    <span class="tag g">好消息</span>
+    这五个坑全部可以在30天内修正,而且不需要报任何课。方法就在后面几节。
+  </div>
+</section>
+
+<!-- ===================== 02 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">02</span><h2>学什么、不学什么</h2></div>
+  <p>"要学的太多"是个错觉。自媒体的知识分两种:<strong>现在就要用的</strong>和<strong>用到再学的</strong>。把后者全部推迟,你的学习清单立刻缩短80%。</p>
+
+  <h3>唯一需要掌握的主线:最小闭环</h3>
+  <div class="flow">
+    <span class="step">① 收窄定位</span><span class="arr">→</span>
+    <span class="step">② 找对标</span><span class="arr">→</span>
+    <span class="step">③ 拆解模仿</span><span class="arr">→</span>
+    <span class="step">④ 发布</span><span class="arr">→</span>
+    <span class="step">⑤ 数据复盘</span><span class="arr">→</span>
+    <span class="step" style="border-style:dashed">回到③</span>
+  </div>
+  <p>这个循环每周转一圈。所有值得学的东西,都在转这个圈的过程中<em>按需学习</em>:写标题卡住了才去学标题,封面点击率低了才去学封面。脱离执行的学习,学完就忘,还加重焦虑。</p>
+
+  <h3>现在学(第一周就用得上)</h3>
+  <ul class="ticks">
+    <li>定位收窄的方法(第03节,10分钟学会)</li>
+    <li>找对标 + 拆解爆款(第04、05节,本手册核心)</li>
+    <li>标题和封面的基本功——从对标账号的爆款里直接学,不用上课</li>
+  </ul>
+
+  <h3>以后学(用到才学)</h3>
+  <ul class="clean">
+    <li>剪辑进阶、拍摄打光——图文起步根本用不上</li>
+    <li>私域运营、引流话术——先有粉丝再说</li>
+    <li>投流(薯条/DOU+)——内容模型没跑通之前,投流是烧钱</li>
+    <li>直播——变现后期的事</li>
+  </ul>
+
+  <h3>永远不学</h3>
+  <ul class="xmarks">
+    <li>大而全的"自媒体全能课"——90%的内容你当下用不到,学完只会更焦虑</li>
+    <li>买粉、互赞群、刷数据——污染账号标签,把号做废</li>
+    <li>"蹭热点秘籍"——知识类账号靠搜索流量和垂直推荐吃饭,不靠热点</li>
+  </ul>
+</section>
+
+<!-- ===================== 03 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">03</span><h2>定位收窄:找不到对标的真正原因</h2></div>
+  <p>你说"找竞品都很难"——不是搜索能力问题,是因为<strong>"知识/技能分享"不是一个定位,是一个大陆</strong>。在大陆上找邻居当然难,搬进一个小区就容易了。</p>
+
+  <h3>收窄公式</h3>
+  <div class="card" style="text-align:center; font-size:17px;">
+    <strong>具体人群 × 具体问题 × 你的交付方式</strong>
+  </div>
+  <table>
+    <tr><th>太宽(找不到对标)</th><th>收窄后(对标一搜一堆)</th></tr>
+    <tr><td class="dim">分享AI知识</td><td>帮不懂技术的职场人,每天5分钟学会一个能直接用的AI技巧</td></tr>
+    <tr><td class="dim">职场干货</td><td>教应届生把实习经历写成能过筛的简历</td></tr>
+    <tr><td class="dim">学习方法</td><td>带在职考研党用碎片时间搭复习计划</td></tr>
+    <tr><td class="dim">理财知识</td><td>给月薪8千的年轻人做"第一笔攒钱"的极简记账法</td></tr>
+  </table>
+
+  <h3>定位三问(写下你的答案)</h3>
+  <ol class="clean">
+    <li><strong>我比普通人强一点的技能是什么?</strong>不需要顶尖,领先目标人群半步就够——"你会而他不会",就有内容可做。</li>
+    <li><strong>哪个话题我能连续输出100个选题不枯竭?</strong>枯竭的方向撑不过起号期。</li>
+    <li><strong>有人愿意为这个"结果"付费吗?</strong>你的目标是副业变现,选题必须通向付费场景(课程、咨询、模板、带货)。变现方式反过来决定内容方向,这是第一性原理。</li>
+  </ol>
+  <div class="callout">
+    <span class="tag a">一句话定位模板</span>
+    我帮 <span class="fill">______(具体人群)</span> 用 <span class="fill">______(你的方法/形式)</span> 解决 <span class="fill">______(具体问题)</span>。<br>
+    写不出这句话,先别发内容;写出来了,下一节的找对标会突然变简单。
+  </div>
+</section>
+
+<!-- ===================== 04 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">04</span><h2>找对标账号:三个渠道,一套标准</h2></div>
+  <p>先明确<strong>什么才算"对标"</strong>。百万大V不是对标,是天花板——他们现在的打法(靠人设、靠体量)你复制不了。真正值得拆的是:</p>
+  <ul class="ticks">
+    <li><strong>同一细分方向</strong>——和你的一句话定位重合度高</li>
+    <li><strong>粉丝1千~10万</strong>——领先你1~2个量级,他们正在走你即将走的路</li>
+    <li><strong>近30天还在涨</strong>——最近有爆款笔记,说明打法在当前算法下有效(去年的爆款经验可能已失效)</li>
+    <li><strong>形式你能复制</strong>——他做图文你也能做图文;他靠出镜颜值而你不想出镜,就不是你的对标</li>
+    <li><strong>低粉爆款优先</strong>——粉丝几百但单篇几千赞的笔记最值钱:说明是选题本身猛,而不是粉丝基数撑的</li>
+  </ul>
+
+  <h3>渠道一:平台内搜索(最重要,零成本)</h3>
+  <ol class="clean">
+    <li>把你的定位拆成<strong>核心词+人群词/场景词</strong>组合去搜:如"AI技巧 职场""简历 应届生""Notion 考研"。</li>
+    <li>按"最热"筛选,把高赞笔记的作者主页点开——<strong>看他是持续产出这类内容,还是偶然爆了一篇</strong>。持续产出的才进对标库。</li>
+    <li>搜视频口播类账号有个技巧:在关键词前加"聊/说/讲"(如搜"聊职场"),能精准捞出个人IP口播号。</li>
+    <li>同时记录:哪些关键词下内容很多但质量差(=机会),哪些关键词全是大V(=红海慎入)。</li>
+  </ol>
+
+  <h3>渠道二:顺藤摸瓜(找到1个=找到10个)</h3>
+  <ol class="clean">
+    <li>找到第一个对标后,看他的<strong>关注列表</strong>——博主几乎都关注同行。</li>
+    <li>看他爆款笔记的<strong>评论区</strong>——同行会来留言混脸熟。</li>
+    <li>连续几天专门刷这类内容并点赞收藏,<strong>把你的推荐页训练成对标账号库</strong>——以后每天刷10分钟推荐页就是在做竞品调研。</li>
+  </ol>
+
+  <h3>渠道三:数据工具(可选,先别付费)</h3>
+  <table>
+    <tr><th>平台</th><th>工具</th><th>说明</th></tr>
+    <tr><td>小红书</td><td>灰豚数据 / 千瓜 / 新红</td><td>灰豚性价比较高;千瓜数据最全但贵,是品牌方在用的;前期免费额度+手动搜索完全够用</td></tr>
+    <tr><td>抖音</td><td>蝉妈妈 / 飞瓜</td><td>查账号涨粉曲线、爆款视频榜,用免费功能即可</td></tr>
+  </table>
+  <div class="callout warn">
+    <span class="tag w">提醒</span>
+    工具是加速器不是必需品。新手期用"搜索+顺藤摸瓜+一张表格"就够了,别一开始就买年费会员——那是另一种"囤课"。
+  </div>
+
+  <h3>目标:建一个 5-3-1 对标库</h3>
+  <ul class="clean">
+    <li><strong>5个</strong>同量级、近期在涨的账号 → 学选题和打法,这是主要模仿对象</li>
+    <li><strong>3个</strong>领先你一个量级的账号 → 学内容体系和变现动作</li>
+    <li><strong>1个</strong>天花板账号 → 只用来看终局方向,不模仿</li>
+  </ul>
+</section>
+
+<!-- ===================== 05 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">05</span><h2>对标拆解模板:照着填就行</h2></div>
+  <p>拆解不是"看一遍觉得不错",而是把别人验证过的结构拆成<strong>你能直接套用的零件</strong>。每个对标账号花30~60分钟,填下面两张表。</p>
+
+  <h3>表一:账号层(每个账号填一次)</h3>
+  <table>
+    <tr><th style="width:32%">拆解项</th><th>要回答的问题</th></tr>
+    <tr><td><strong>一句话定位</strong></td><td>他帮谁、用什么方式、解决什么问题?(和你的定位公式对齐)</td></tr>
+    <tr><td><strong>粉丝量 / 起号时长</strong></td><td>多少粉?第一篇笔记发布于何时?→ 推算合理预期</td></tr>
+    <tr><td><strong>更新频率</strong></td><td>每周几篇?哪种频率下数据最好?</td></tr>
+    <tr><td><strong>内容配比</strong></td><td>干货 / 人设故事 / 互动话题 各占几成?</td></tr>
+    <tr><td><strong>变现方式</strong></td><td>挂了什么?橱窗、广告合作、课程、引私域?→ 这就是你未来的变现地图</td></tr>
+  </table>
+
+  <h3>表二:爆款层(每个账号挑赞藏最高的3~5篇,每篇填一行)</h3>
+  <table>
+    <tr><th style="width:32%">拆解项</th><th>要回答的问题</th></tr>
+    <tr><td><strong>选题</strong></td><td>戳的是哪类人的哪个具体痛点?为什么这个人群会点?</td></tr>
+    <tr><td><strong>标题结构</strong></td><td>用了什么钩子?数字、悬念、人群点名、结果承诺…能否总结成句式?</td></tr>
+    <tr><td><strong>封面 / 前3秒</strong></td><td>图文看首图:大字?对比图?截图?视频看前3秒怎么留住人(决定完播率的关键)</td></tr>
+    <tr><td><strong>内容结构</strong></td><td>开头怎么引入 → 中间怎么展开 → 结尾怎么引导互动?列出小标题骨架</td></tr>
+    <tr><td><strong>评论区</strong></td><td>大家在问什么、补充什么?<em>评论区的问题=现成的选题库</em></td></tr>
+    <tr><td><strong>我怎么用</strong></td><td>这个选题我能换什么角度做?我的差异点是什么(更细人群/我的亲身经历/更好的呈现)?</td></tr>
+  </table>
+
+  <div class="callout">
+    <span class="tag a">模仿的边界</span>
+    学的是<strong>选题方向、标题句式、内容结构</strong>这些"骨架";正文、案例、观点必须是你自己的"血肉"。像素级照搬会被平台判定抄袭、被同行挂,反而毁号。
+  </div>
+</section>
+
+<!-- ===================== 06 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">06</span><h2>30天行动计划</h2></div>
+
+  <h3>第1周:只准备,不硬发</h3>
+  <ul class="clean">
+    <li>写出一句话定位(第03节),想不清就写三版,发给朋友问"你会关注哪个"</li>
+    <li>建好 5-3-1 对标库,完成至少10篇爆款拆解(第05节表格)</li>
+    <li>从拆解结果+对标评论区里整理出<strong>30个选题</strong>,按"我最有把握讲好"排序</li>
+    <li>确定一个可复制的内容模板(如:痛点标题 + 大字封面 + 3步干货 + 结尾提问)</li>
+  </ul>
+
+  <h3>第2~4周:猛更 + 每周复盘</h3>
+  <ul class="clean">
+    <li><strong>每周3~5篇</strong>,全部围绕同一定位垂直输出——前15篇像钉钉子一样把账号标签钉实,别发任何无关内容</li>
+    <li>每篇 = 对标验证过的结构 + 你自己的内容;单篇制作不超过2小时,完成比完美重要</li>
+    <li><strong>每周日复盘30分钟</strong>,只看三个数,对应三种修法:</li>
+  </ul>
+  <table>
+    <tr><th>数据信号</th><th>说明什么</th><th>下周怎么改</th></tr>
+    <tr><td>曝光有、点击低</td><td>封面标题不行</td><td>换标题句式、重做封面,同选题可以改头换面再发</td></tr>
+    <tr><td>点击有、互动低</td><td>内容不够有用/没到位</td><td>加具体案例和步骤,结尾明确引导"收藏/评论"</td></tr>
+    <tr><td>互动有、涨粉少</td><td>主页没接住</td><td>优化简介和置顶,让人一眼明白"关注你能持续得到什么"</td></tr>
+  </table>
+
+  <h3>第30天:决策点</h3>
+  <p>回看全部笔记,找出数据最好的1~2类 → <strong>接下来只放大这类</strong>(同选题换角度、做成系列)。这就是"跑通内容模型"。如果全军覆没,大概率是定位或选题问题,回到第03节调整定位再来一轮——这不是失败,是正常的测试成本。</p>
+  <div class="callout good">
+    <span class="tag g">关于多平台</span>
+    等小红书模型跑通后,同一内容改改格式分发到抖音/视频号/B站(图文转口播、竖版重剪),此时多平台才是杠杆而不是负担。顺序永远是:<strong>先跑通一个,再分发全部。</strong>
+  </div>
+</section>
+
+<!-- ===================== 07 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">07</span><h2>副业变现路径:钱从哪来</h2></div>
+  <p>知识类账号在小红书的常见变现方式,按你能碰到的先后顺序:</p>
+  <table>
+    <tr><th>阶段</th><th>方式</th><th>说明</th></tr>
+    <tr><td><strong>约1000粉起</strong></td><td>广告合作</td><td>开通蒲公英平台接商单;垂直知识类账号粉丝虽少但精准,报价不低</td></tr>
+    <tr><td><strong>千粉~万粉</strong></td><td>虚拟产品 / 知识付费</td><td>模板、资料包、小课程——知识类账号最顺的变现,边际成本几乎为零</td></tr>
+    <tr><td><strong>粉丝信任沉淀后</strong></td><td>咨询 / 训练营 / 私域</td><td>客单价最高;注意平台对站外引流管控严格,用合规方式(如群聊、店铺)承接</td></tr>
+    <tr><td><strong>随时可叠加</strong></td><td>好物带货 / 开店</td><td>与知识内容相关的工具、书、装备,顺手挂车即可,0粉也能开店</td></tr>
+  </table>
+  <p>再强调一次那个反直觉的点:<strong>不是先涨粉再想变现,而是先想清楚变现方式,再倒推该发什么内容、吸引谁关注。</strong>想卖简历模板,就发简历干货吸引求职者;想接AI工具商单,就持续测评AI工具。</p>
+</section>
+
+<!-- ===================== 08 ===================== -->
+<section>
+  <div class="sec-head"><span class="sec-num">08</span><h2>博主那么多,该跟谁学</h2></div>
+  <p>最后解决"方案太多不知道参考谁"。用这两组信号过滤,能避开90%的坑:</p>
+  <h3>红灯信号(直接划走)</h3>
+  <ul class="xmarks">
+    <li>内容以晒收入截图、晒学员战报为主,方法论含糊其辞</li>
+    <li>承诺"7天涨万粉""月入过万保姆级教程"</li>
+    <li>卖大而全的高价课,且自己的账号已经停更或数据平平</li>
+    <li>制造焦虑逼单:"现在不做就晚了""最后X个名额"</li>
+  </ul>
+  <h3>绿灯信号(值得跟)</h3>
+  <ul class="ticks">
+    <li>自己的账号还在持续更新,数据真实可查</li>
+    <li>教的方法具体、可验证、当天就能上手试</li>
+    <li>免费内容已经足够有用——好老师的免费内容比割韭菜的付费课更值钱</li>
+  </ul>
+  <div class="callout warn">
+    <span class="tag w">纪律</span>
+    最多只跟1~2个博主深学,学到一个方法<strong>24小时内用一次</strong>,用完再学下一个。收藏夹里躺着的100篇干货,价值为零;你的对标库和数据复盘,才是最好的老师。
+  </div>
+</section>
+
+<p class="divider-note">—— 手册到此为止,剩下的交给执行 ——</p>
+
+<footer>
+  <p style="margin-bottom:8px"><strong>方法论参考来源:</strong></p>
+  <ul style="padding-left:20px">
+    <li><a href="https://www.woshipm.com/share/6352435.html">小红书科学起号:2026还行之有效的起号方法(人人都是产品经理)</a></li>
+    <li><a href="https://www.woshipm.com/share/6204635.html">短视频如何找对标账号?(人人都是产品经理)</a></li>
+    <li><a href="https://www.digitaling.com/articles/1432206.html">小红书变现7种模式全解析(数英)</a></li>
+    <li><a href="https://www.niaogebiji.com/article-151233-1.html">小红书四大数据平台横向测评(鸟哥笔记)</a></li>
+  </ul>
+  <p style="margin-top:10px">平台规则与工具价格随时间变化,执行前以平台官方最新说明为准。</p>
+</footer>
+
+</div>
+</body>
+</html>
